@@ -279,6 +279,7 @@ indicator,Text,emeraldbridge.rivetpanel-dev,90,90,Removed from VS Marketplace: M
 indicator,Text,emeralddata.quartzplan-prod,90,90,Removed from VS Marketplace: Malware.,malware;critical
 indicator,Text,emeraldtech.desknotes-dev,90,90,Removed from VS Marketplace: Malware.,malware;critical
 indicator,Text,emotionkyoseparate.turkish-language-pack,90,90,sleeper extension - glassworm supply chain,malware;critical
+indicator,Text,employee-agents.Employee-agents-ide,90,90,Removed from VS Marketplace: Malware.,malware;critical
 indicator,Text,epichipporedeem.prettier-eslint-formatter,90,90,sleeper extension - glassworm supply chain,malware;critical
 indicator,Text,ErickChandra.socratic-code-hinter,90,90,Removed from VS Marketplace: Malware.,malware;critical
 indicator,Text,EricWrite.dsafsadas,90,90,Removed from VS Marketplace: Malware.,malware;critical
@@ -474,6 +475,7 @@ indicator,Text,kineticdynamics.sagelist-prod,90,90,Removed from VS Marketplace: 
 indicator,Text,kineticglobal.archub-app,90,90,Removed from VS Marketplace: Malware.,malware;critical
 indicator,Text,kinetictech.atlasboard-app,90,90,Removed from VS Marketplace: Malware.,malware;critical
 indicator,Text,kineticventures.weavecards-prod,90,90,Removed from VS Marketplace: Malware.,malware;critical
+indicator,Text,kjnjkn.gpt-code-antigravity,90,90,Removed from VS Marketplace: Malware.,malware;critical
 indicator,Text,ko-zu-gun-studio.synchronization-settings-vscode,90,90,compromised - glassworm supply chain attack,malware;critical
 indicator,Text,KronaSecurity.krona-vscode-extension,90,90,Removed from VS Marketplace: Malware.,malware;critical
 indicator,Text,krosarin.npm-fast-studio,90,90,sleeper extension - glassworm supply chain,malware;critical
@@ -1409,6 +1411,7 @@ indicator,Text,hetu.HetuGit,75,75,Removed from VS Marketplace: Impersonation.,im
 indicator,Text,hikaoxx-tech.dsh-pro,75,75,Removed from VS Marketplace: Impersonation.,impersonation;high
 indicator,Text,hkalyane.csv-advanced-editor,75,75,Removed from VS Marketplace: Impersonation.,impersonation;high
 indicator,Text,HMCTS.dtsse-jenkins,75,75,Removed from VS Marketplace: Impersonation.,impersonation;high
+indicator,Text,HMCTS.hmcts-builds,75,75,Removed from VS Marketplace: Impersonation.,impersonation;high
 indicator,Text,hollykbuck.opengitea,75,75,Removed from VS Marketplace: Impersonation.,impersonation;high
 indicator,Text,HonzaPudil.vscode-theme-onedarker-custom,75,75,Removed from VS Marketplace: Impersonation.,impersonation;high
 indicator,Text,hoOJluGun.ho-ojlugun-ai,75,75,Removed from VS Marketplace: Impersonation.,impersonation;high
@@ -1447,6 +1450,7 @@ indicator,Text,inu1255.easy-sftp,75,75,Removed from VS Marketplace: Impersonatio
 indicator,Text,involvex.involvexs-opencode-gui,75,75,Removed from VS Marketplace: Impersonation.,impersonation;high
 indicator,Text,iridium.pinkcandy,75,75,Removed from VS Marketplace: Impersonation.,impersonation;high
 indicator,Text,irodev.php-blade-livewire-formatter,75,75,Removed from VS Marketplace: Impersonation.,impersonation;high
+indicator,Text,irsooti.opencode-models,75,75,Removed from VS Marketplace: Impersonation.,impersonation;high
 indicator,Text,iSayme.vscode-prettier-standard,75,75,Removed from VS Marketplace: Impersonation.,impersonation;high
 indicator,Text,Itchino.robloxlsp-for-exploit,75,75,Removed from VS Marketplace: Impersonation.,impersonation;high
 indicator,Text,itv3.kilo-code-plus,75,75,Removed from VS Marketplace: Impersonation.,impersonation;high
@@ -1758,6 +1762,7 @@ indicator,Text,oluwasege.nightowl2026-reloaded,75,75,Removed from VS Marketplace
 indicator,Text,OmGawande.sonata,75,75,Removed from VS Marketplace: Impersonation.,impersonation;high
 indicator,Text,onreal-Elysia886.elysia-todo-tree,75,75,Removed from VS Marketplace: Impersonation.,impersonation;high
 indicator,Text,OPENEDAI.OPENEDAI,75,75,Removed from VS Marketplace: Impersonation.,impersonation;high
+indicator,Text,OrangeX4.hsnips,75,75,Removed from VS Marketplace: Impersonation.,impersonation;high
 indicator,Text,orca.vscode-armlite,75,75,Removed from VS Marketplace: Impersonation.,impersonation;high
 indicator,Text,OriVale.clineneo,75,75,Removed from VS Marketplace: Impersonation.,impersonation;high
 indicator,Text,OrqentAi.orqentai-code,75,75,Removed from VS Marketplace: Impersonation.,impersonation;high
@@ -2659,6 +2664,7 @@ indicator,Text,PTIT.ptit-java-timeline,50,50,Removed from VS Marketplace: Untrus
 indicator,Text,pypi.yoyoyo,50,50,Removed from VS Marketplace: Untrustworthy.,untrustworthy;medium
 indicator,Text,qaqulya2.ai-autocomplete2,50,50,Removed from VS Marketplace: Untrustworthy.,untrustworthy;medium
 indicator,Text,QiYijiazhen.glm-for-copilot,50,50,Removed from VS Marketplace: Untrustworthy.,untrustworthy;medium
+indicator,Text,QuantumWizardz.threatlens-vscode,50,50,Removed from VS Marketplace: Untrustworthy.,untrustworthy;medium
 indicator,Text,quartz.quartz-markdown-editor,50,50,Removed from VS Marketplace: Untrustworthy.,untrustworthy;medium
 indicator,Text,quickdm.qdm-np-4103,50,50,Removed from VS Marketplace: Untrustworthy.,untrustworthy;medium
 indicator,Text,quickdm.qdm-np-4105,50,50,Removed from VS Marketplace: Untrustworthy.,untrustworthy;medium

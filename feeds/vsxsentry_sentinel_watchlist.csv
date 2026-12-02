@@ -279,6 +279,7 @@ emeraldbridge.rivetpanel-dev,emeraldbridge,critical,malware,Removed from VS Mark
 emeralddata.quartzplan-prod,emeralddata,critical,malware,Removed from VS Marketplace: Malware.,microsoft_removed_packages
 emeraldtech.desknotes-dev,emeraldtech,critical,malware,Removed from VS Marketplace: Malware.,microsoft_removed_packages
 emotionkyoseparate.turkish-language-pack,emotionkyoseparate,critical,malware,sleeper extension - glassworm supply chain,static_list
+employee-agents.Employee-agents-ide,employee-agents,critical,malware,Removed from VS Marketplace: Malware.,microsoft_removed_packages
 epichipporedeem.prettier-eslint-formatter,epichipporedeem,critical,malware,sleeper extension - glassworm supply chain,static_list
 ErickChandra.socratic-code-hinter,ErickChandra,critical,malware,Removed from VS Marketplace: Malware.,microsoft_removed_packages
 EricWrite.dsafsadas,EricWrite,critical,malware,Removed from VS Marketplace: Malware.,microsoft_removed_packages
@@ -474,6 +475,7 @@ kineticdynamics.sagelist-prod,kineticdynamics,critical,malware,Removed from VS M
 kineticglobal.archub-app,kineticglobal,critical,malware,Removed from VS Marketplace: Malware.,microsoft_removed_packages
 kinetictech.atlasboard-app,kinetictech,critical,malware,Removed from VS Marketplace: Malware.,microsoft_removed_packages
 kineticventures.weavecards-prod,kineticventures,critical,malware,Removed from VS Marketplace: Malware.,microsoft_removed_packages
+kjnjkn.gpt-code-antigravity,kjnjkn,critical,malware,Removed from VS Marketplace: Malware.,microsoft_removed_packages
 ko-zu-gun-studio.synchronization-settings-vscode,ko-zu-gun-studio,critical,malware,compromised - glassworm supply chain attack,static_list
 KronaSecurity.krona-vscode-extension,KronaSecurity,critical,malware,Removed from VS Marketplace: Malware.,microsoft_removed_packages
 krosarin.npm-fast-studio,krosarin,critical,malware,sleeper extension - glassworm supply chain,static_list
@@ -1409,6 +1411,7 @@ hetu.HetuGit,hetu,high,impersonation,Removed from VS Marketplace: Impersonation.
 hikaoxx-tech.dsh-pro,hikaoxx-tech,high,impersonation,Removed from VS Marketplace: Impersonation.,microsoft_removed_packages
 hkalyane.csv-advanced-editor,hkalyane,high,impersonation,Removed from VS Marketplace: Impersonation.,microsoft_removed_packages
 HMCTS.dtsse-jenkins,HMCTS,high,impersonation,Removed from VS Marketplace: Impersonation.,microsoft_removed_packages
+HMCTS.hmcts-builds,HMCTS,high,impersonation,Removed from VS Marketplace: Impersonation.,microsoft_removed_packages
 hollykbuck.opengitea,hollykbuck,high,impersonation,Removed from VS Marketplace: Impersonation.,microsoft_removed_packages
 HonzaPudil.vscode-theme-onedarker-custom,HonzaPudil,high,impersonation,Removed from VS Marketplace: Impersonation.,microsoft_removed_packages
 hoOJluGun.ho-ojlugun-ai,hoOJluGun,high,impersonation,Removed from VS Marketplace: Impersonation.,microsoft_removed_packages
@@ -1447,6 +1450,7 @@ inu1255.easy-sftp,inu1255,high,impersonation,Removed from VS Marketplace: Impers
 involvex.involvexs-opencode-gui,involvex,high,impersonation,Removed from VS Marketplace: Impersonation.,microsoft_removed_packages
 iridium.pinkcandy,iridium,high,impersonation,Removed from VS Marketplace: Impersonation.,microsoft_removed_packages
 irodev.php-blade-livewire-formatter,irodev,high,impersonation,Removed from VS Marketplace: Impersonation.,microsoft_removed_packages
+irsooti.opencode-models,irsooti,high,impersonation,Removed from VS Marketplace: Impersonation.,microsoft_removed_packages
 iSayme.vscode-prettier-standard,iSayme,high,impersonation,Removed from VS Marketplace: Impersonation.,microsoft_removed_packages
 Itchino.robloxlsp-for-exploit,Itchino,high,impersonation,Removed from VS Marketplace: Impersonation.,microsoft_removed_packages
 itv3.kilo-code-plus,itv3,high,impersonation,Removed from VS Marketplace: Impersonation.,microsoft_removed_packages
@@ -1758,6 +1762,7 @@ oluwasege.nightowl2026-reloaded,oluwasege,high,impersonation,Removed from VS Mar
 OmGawande.sonata,OmGawande,high,impersonation,Removed from VS Marketplace: Impersonation.,microsoft_removed_packages
 onreal-Elysia886.elysia-todo-tree,onreal-Elysia886,high,impersonation,Removed from VS Marketplace: Impersonation.,microsoft_removed_packages
 OPENEDAI.OPENEDAI,OPENEDAI,high,impersonation,Removed from VS Marketplace: Impersonation.,microsoft_removed_packages
+OrangeX4.hsnips,OrangeX4,high,impersonation,Removed from VS Marketplace: Impersonation.,microsoft_removed_packages
 orca.vscode-armlite,orca,high,impersonation,Removed from VS Marketplace: Impersonation.,microsoft_removed_packages
 OriVale.clineneo,OriVale,high,impersonation,Removed from VS Marketplace: Impersonation.,microsoft_removed_packages
 OrqentAi.orqentai-code,OrqentAi,high,impersonation,Removed from VS Marketplace: Impersonation.,microsoft_removed_packages
@@ -2659,6 +2664,7 @@ PTIT.ptit-java-timeline,PTIT,medium,untrustworthy,Removed from VS Marketplace: U
 pypi.yoyoyo,pypi,medium,untrustworthy,Removed from VS Marketplace: Untrustworthy.,microsoft_removed_packages
 qaqulya2.ai-autocomplete2,qaqulya2,medium,untrustworthy,Removed from VS Marketplace: Untrustworthy.,microsoft_removed_packages
 QiYijiazhen.glm-for-copilot,QiYijiazhen,medium,untrustworthy,Removed from VS Marketplace: Untrustworthy.,microsoft_removed_packages
+QuantumWizardz.threatlens-vscode,QuantumWizardz,medium,untrustworthy,Removed from VS Marketplace: Untrustworthy.,microsoft_removed_packages
 quartz.quartz-markdown-editor,quartz,medium,untrustworthy,Removed from VS Marketplace: Untrustworthy.,microsoft_removed_packages
 quickdm.qdm-np-4103,quickdm,medium,untrustworthy,Removed from VS Marketplace: Untrustworthy.,microsoft_removed_packages
 quickdm.qdm-np-4105,quickdm,medium,untrustworthy,Removed from VS Marketplace: Untrustworthy.,microsoft_removed_packages

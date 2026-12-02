@@ -363,6 +363,7 @@ GumAAA.gum-dep-checker
 GustavoMaia.gruber-adapted
 Guyutongxue.gts-vscode
 HMCTS.dtsse-jenkins
+HMCTS.hmcts-builds
 HTMLLanguage.html-css-support
 HaMa.zoniva-ai
 Hakai.functional-purple-modified
@@ -665,6 +666,7 @@ OmGawande.sonata
 OmniMind.node-ai
 Onaga08.vibecode
 Oracle.sql-developer
+OrangeX4.hsnips
 OriVale.clineneo
 OrqentAi.orqentai-code
 OryonTechnology.oryon
@@ -737,6 +739,7 @@ QuantumCodeLabs.ayu-theme
 QuantumCodeLabs.darky-ai
 QuantumCodeLabs.dracula-pro-theme
 QuantumCodeLabs.qoodo-ai-assistant
+QuantumWizardz.threatlens-vscode
 RPinkau.al-object-id-samurai
 RYNBD.rynbd-laragon-terminal-pro
 Rabiloo.ethery
@@ -1518,6 +1521,7 @@ emeraldtech.desknotes-dev
 emersxw.min-theme-emersxw
 emmy1ua.net
 emotionkyoseparate.turkish-language-pack
+employee-agents.Employee-agents-ide
 env.Better-dotenv
 env.Javascript-snippets-plus
 epichipporedeem.prettier-eslint-formatter
@@ -1790,6 +1794,7 @@ irodev.php-blade-livewire-formatter
 ironai.lumenboard-app
 ironllc.compassbase-dev
 ironplc.ironplc
+irsooti.opencode-models
 ismael-ripoll.abaquspy-input-file-syntax-highlighter
 itanshield.titanshield-vscode
 itv3.kilo-code-plus
@@ -1909,6 +1914,7 @@ kineticventures.weavecards-prod
 kingace2056.json-to-dart-fixed-kingace2056
 kingepic84.symphony-language
 kiracode.kira-code
+kjnjkn.gpt-code-antigravity
 kliklamala.nimala-raku-lsp-client
 ko-zu-gun-studio.synchronization-settings-vscode
 kodawari.cline-japanese
