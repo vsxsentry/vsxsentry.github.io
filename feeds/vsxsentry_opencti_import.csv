@@ -140,6 +140,10 @@ indicator,Text,breluven.html-smart-suite,90,90,sleeper extension - glassworm sup
 indicator,Text,brenaven.cursor-rich-helper,90,90,sleeper extension - glassworm supply chain,malware;critical
 indicator,Text,brixmundo.eca-easy-tool,90,90,sleeper extension - glassworm supply chain,malware;critical
 indicator,Text,brixovik.es7-quick-hub,90,90,sleeper extension - glassworm supply chain,malware;critical
+indicator,Text,brokkeskold52.theme-cobalt12,90,90,Removed from VS Marketplace: Malware.,malware;critical
+indicator,Text,brokkeskold52.theme-cobalt4,90,90,Removed from VS Marketplace: Malware.,malware;critical
+indicator,Text,brokkeskold52.theme-cobalt5,90,90,Removed from VS Marketplace: Malware.,malware;critical
+indicator,Text,brokkeskold52.theme-cobalt6,90,90,Removed from VS Marketplace: Malware.,malware;critical
 indicator,Text,bug-author.shadure,90,90,Removed from VS Marketplace: Malware.,malware;critical
 indicator,Text,BurrowsInc.oktaauth,90,90,Removed from VS Marketplace: Malware.,malware;critical
 indicator,Text,ByteBarn.byte-barn-devkit,90,90,Removed from VS Marketplace: Malware.,malware;critical
@@ -188,6 +192,7 @@ indicator,Text,codivus.codivus,90,90,Removed from VS Marketplace: Malware.,malwa
 indicator,Text,codwayexten.code-way-extension,90,90,compromised - glassworm supply chain attack,malware;critical
 indicator,Text,cometdevelopment.panelplan-dev,90,90,Removed from VS Marketplace: Malware.,malware;critical
 indicator,Text,cometforge.onyxdesk-prod,90,90,Removed from VS Marketplace: Malware.,malware;critical
+indicator,Text,confortoapo.min-theme2,90,90,Removed from VS Marketplace: Malware.,malware;critical
 indicator,Text,Corebyte.canvasstudiodev,90,90,Removed from VS Marketplace: Malware.,malware;critical
 indicator,Text,cosmic-themes.sql-formatter,90,90,compromised - glassworm supply chain attack,malware;critical
 indicator,Text,cosmic-themes.theme-cosmic-nebula,90,90,Removed from VS Marketplace: Malware.,malware;critical
@@ -262,6 +267,7 @@ indicator,Text,DriftHubs.drift-hubs,90,90,Removed from VS Marketplace: Malware.,
 indicator,Text,drovenko.data-live-suite,90,90,sleeper extension - glassworm supply chain,malware;critical
 indicator,Text,eamodas.shiny-vscode,90,90,Removed from VS Marketplace: Malware.,malware;critical
 indicator,Text,easymath.easymath,90,90,Removed from VS Marketplace: Malware.,malware;critical
+indicator,Text,ebas3craftsrl.unicredit-facepalm-prevention,90,90,Removed from VS Marketplace: Malware.,malware;critical
 indicator,Text,EchelonStudios.blockchain-language-support,90,90,Removed from VS Marketplace: Malware.,malware;critical
 indicator,Text,echogroup.inkpad-dev,90,90,Removed from VS Marketplace: Malware.,malware;critical
 indicator,Text,echovision.quartzhub-dev,90,90,Removed from VS Marketplace: Malware.,malware;critical
@@ -272,6 +278,7 @@ indicator,Text,EffetMer.darkgpt,90,90,Removed from VS Marketplace: Malware.,malw
 indicator,Text,EHooley.solibity-lang,90,90,Removed from VS Marketplace: Malware.,malware;critical
 indicator,Text,EladNahman.Super-Cool-Extension,90,90,Removed from VS Marketplace: Malware.,malware;critical
 indicator,Text,EllisonBrett.givingblankies,90,90,Removed from VS Marketplace: Malware.,malware;critical
+indicator,Text,elmorefugler77.gta-iv-theme-extended8,90,90,Removed from VS Marketplace: Malware.,malware;critical
 indicator,Text,emberlogic.sagework-prod,90,90,Removed from VS Marketplace: Malware.,malware;critical
 indicator,Text,emberpeak.arclab-prod,90,90,Removed from VS Marketplace: Malware.,malware;critical
 indicator,Text,emberstack.slatepad-app,90,90,Removed from VS Marketplace: Malware.,malware;critical
@@ -279,6 +286,7 @@ indicator,Text,emeraldbridge.rivetpanel-dev,90,90,Removed from VS Marketplace: M
 indicator,Text,emeralddata.quartzplan-prod,90,90,Removed from VS Marketplace: Malware.,malware;critical
 indicator,Text,emeraldtech.desknotes-dev,90,90,Removed from VS Marketplace: Malware.,malware;critical
 indicator,Text,emotionkyoseparate.turkish-language-pack,90,90,sleeper extension - glassworm supply chain,malware;critical
+indicator,Text,employee-agents-extension.employee-agents-extension,90,90,Removed from VS Marketplace: Malware.,malware;critical
 indicator,Text,employee-agents.Employee-agents-ide,90,90,Removed from VS Marketplace: Malware.,malware;critical
 indicator,Text,epichipporedeem.prettier-eslint-formatter,90,90,sleeper extension - glassworm supply chain,malware;critical
 indicator,Text,ErickChandra.socratic-code-hinter,90,90,Removed from VS Marketplace: Malware.,malware;critical
@@ -505,6 +513,8 @@ indicator,Text,LaunchAppsLLC.launchdesk-app,90,90,Removed from VS Marketplace: M
 indicator,Text,Lavender-Studio.theme-lavender-dreams,90,90,compromised - glassworm supply chain attack,malware;critical
 indicator,Text,leonardomth.claudio-code,90,90,Removed from VS Marketplace: Malware.,malware;critical
 indicator,Text,levicarlsson.shelly,90,90,Removed from VS Marketplace: Malware.,malware;critical
+indicator,Text,lightambriz.gta-iv-theme-extended-4,90,90,Removed from VS Marketplace: Malware.,malware;critical
+indicator,Text,lightambriz.gta-iv-theme-extended-5,90,90,Removed from VS Marketplace: Malware.,malware;critical
 indicator,Text,LihengLuo.proxy-bridge-extension-pack,90,90,Removed from VS Marketplace: Malware.,malware;critical
 indicator,Text,Lily-Pathvela.lily-pathvela,90,90,Removed from VS Marketplace: Malware.,malware;critical
 indicator,Text,LineInnovation.LineDeck,90,90,Removed from VS Marketplace: Malware.,malware;critical
@@ -587,6 +597,7 @@ indicator,Text,msrc-xdm-lab-20261001.sep-chain-static-b-20261105,90,90,Removed f
 indicator,Text,mswincx.antigravity-cockpit,90,90,compromised - glassworm supply chain attack,malware;critical
 indicator,Text,mswincx.antigravity-cockpit-extension,90,90,compromised - glassworm supply chain attack,malware;critical
 indicator,Text,MusicCreates.musicicgen,90,90,Removed from VS Marketplace: Malware.,malware;critical
+indicator,Text,mussellsielski.gta-iv-theme-extended7,90,90,Removed from VS Marketplace: Malware.,malware;critical
 indicator,Text,namopins.prettier-pro-vscode-extension,90,90,compromised - glassworm supply chain attack,malware;critical
 indicator,Text,nebulasecurity.canvasdocs-app,90,90,Removed from VS Marketplace: Malware.,malware;critical
 indicator,Text,nebulavision.dashtrack-dev,90,90,Removed from VS Marketplace: Malware.,malware;critical
@@ -708,6 +719,7 @@ indicator,Text,quasarbridge.trellisflow-dev,90,90,Removed from VS Marketplace: M
 indicator,Text,quasarbyte.atlasdocs-app,90,90,Removed from VS Marketplace: Malware.,malware;critical
 indicator,Text,quasarsecurity.harborgrid-prod,90,90,Removed from VS Marketplace: Malware.,malware;critical
 indicator,Text,quasarventures.novawork-app,90,90,Removed from VS Marketplace: Malware.,malware;critical
+indicator,Text,r3basecraft.whoopsie,90,90,Removed from VS Marketplace: Malware.,malware;critical
 indicator,Text,RabobankAI.rabobank-code-assistant,90,90,Removed from VS Marketplace: Malware.,malware;critical
 indicator,Text,RachelFront.asdtif,90,90,Removed from VS Marketplace: Malware.,malware;critical
 indicator,Text,raidenshogun.javascript-null-sequence,90,90,Removed from VS Marketplace: Malware.,malware;critical
@@ -717,6 +729,8 @@ indicator,Text,raptorstone.pixeldeck-app,90,90,Removed from VS Marketplace: Malw
 indicator,Text,RblxTasker.RblxTasker,90,90,Removed from VS Marketplace: Malware.,malware;critical
 indicator,Text,reactsnippetsai.es7-react-js-snippets-ai,90,90,Removed from VS Marketplace: Malware.,malware;critical
 indicator,Text,RealismHub.trello-management,90,90,Removed from VS Marketplace: Malware.,malware;critical
+indicator,Text,rebas3craftsrl.unicredit-facepalm-prevention,90,90,Removed from VS Marketplace: Malware.,malware;critical
+indicator,Text,rebasecraft-srl.unicredit-oops-detector,90,90,Removed from VS Marketplace: Malware.,malware;critical
 indicator,Text,redcapcollective.vscode-quarkus-elite-suite,90,90,compromised - glassworm supply chain attack,malware;critical
 indicator,Text,redmat.vscode-quarkus-pro,90,90,Removed from VS Marketplace: Malware.,malware;critical
 indicator,Text,riai-marketplace.riai-marketplace-mcp-test,90,90,Removed from VS Marketplace: Malware.,malware;critical
@@ -775,6 +789,7 @@ indicator,Text,spacesalamanderhook.italian-language-pack,90,90,sleeper extension
 indicator,Text,sparrowcodes.sparrowcodes,90,90,Removed from VS Marketplace: Malware.,malware;critical
 indicator,Text,spikearshock.csv-rainbow,90,90,sleeper extension - glassworm supply chain,malware;critical
 indicator,Text,spinback.spinback,90,90,Removed from VS Marketplace: Malware.,malware;critical
+indicator,Text,sprintkeep.time-tracking-timesheets,90,90,Removed from VS Marketplace: Malware.,malware;critical
 indicator,Text,SprintlyLLC.Sprintly,90,90,Removed from VS Marketplace: Malware.,malware;critical
 indicator,Text,sremekov.javascriptsnippets-rich-craft,90,90,sleeper extension - glassworm supply chain,malware;critical
 indicator,Text,sremovik.dendron-deep-hub,90,90,sleeper extension - glassworm supply chain,malware;critical
@@ -924,6 +939,7 @@ indicator,Text,VSDeveloper.theme-library-vs,90,90,Removed from VS Marketplace: M
 indicator,Text,VSDeveloper.universal-intellisense,90,90,Removed from VS Marketplace: Malware.,malware;critical
 indicator,Text,vtkn.amazon-bedrock-copilot-chat,90,90,Removed from VS Marketplace: Malware.,malware;critical
 indicator,Text,vuesnippetsai.vue-snippets-ai,90,90,Removed from VS Marketplace: Malware.,malware;critical
+indicator,Text,wainiokaylor.min-theme3,90,90,Removed from VS Marketplace: Malware.,malware;critical
 indicator,Text,Walke.gta-iv-theme-extended2,90,90,Removed from VS Marketplace: Malware.,malware;critical
 indicator,Text,waveai.mintflow-dev,90,90,Removed from VS Marketplace: Malware.,malware;critical
 indicator,Text,WEB3Foundation.cxzczxcxz,90,90,Removed from VS Marketplace: Malware.,malware;critical
@@ -957,6 +973,7 @@ indicator,Text,YogevAvitan.codeivri-vscode,90,90,Removed from VS Marketplace: Ma
 indicator,Text,YuanSoftware.opencanvas-app,90,90,Removed from VS Marketplace: Malware.,malware;critical
 indicator,Text,yujiitadori.demon-slayer-infinity-castle,90,90,Removed from VS Marketplace: Malware.,malware;critical
 indicator,Text,yujiitadori.the-undertaker-2,90,90,Removed from VS Marketplace: Malware.,malware;critical
+indicator,Text,zanellaivanoff.gta-iv-theme-extended6,90,90,Removed from VS Marketplace: Malware.,malware;critical
 indicator,Text,zenithcollective.deskcanvas-dev,90,90,Removed from VS Marketplace: Malware.,malware;critical
 indicator,Text,zenithfoundry.chalkspace-dev,90,90,Removed from VS Marketplace: Malware.,malware;critical
 indicator,Text,zenithindustries.tiledeck-app,90,90,Removed from VS Marketplace: Malware.,malware;critical
@@ -1546,6 +1563,7 @@ indicator,Text,kindly-robotics.inferall-ai,75,75,Removed from VS Marketplace: Im
 indicator,Text,kingace2056.json-to-dart-fixed-kingace2056,75,75,Removed from VS Marketplace: Impersonation.,impersonation;high
 indicator,Text,kiracode.kira-code,75,75,Removed from VS Marketplace: Impersonation.,impersonation;high
 indicator,Text,KirillKnize.test-extension-vscode,75,75,Removed from VS Marketplace: Impersonation.,impersonation;high
+indicator,Text,KiviroThemes.github-vscode-theme,75,75,Removed from VS Marketplace: Impersonation.,impersonation;high
 indicator,Text,kliklamala.nimala-raku-lsp-client,75,75,Removed from VS Marketplace: Impersonation.,impersonation;high
 indicator,Text,Klioai.Klioai,75,75,Removed from VS Marketplace: Impersonation.,impersonation;high
 indicator,Text,KMSLV.c-ai-chan,75,75,Removed from VS Marketplace: Impersonation.,impersonation;high
@@ -2572,6 +2590,7 @@ indicator,Text,Hayyim-Rosenrot.testcalcexecutorblob,50,50,Removed from VS Market
 indicator,Text,HeleneSmith.rSW,50,50,Removed from VS Marketplace: Untrustworthy.,untrustworthy;medium
 indicator,Text,htmlhost.htmlhost,50,50,Removed from VS Marketplace: Untrustworthy.,untrustworthy;medium
 indicator,Text,HuxLabs.huxlabsapp,50,50,Removed from VS Marketplace: Untrustworthy.,untrustworthy;medium
+indicator,Text,i2288probe.i2288poc,50,50,Removed from VS Marketplace: Untrustworthy.,untrustworthy;medium
 indicator,Text,ink-byte.sgf-preview,50,50,Removed from VS Marketplace: Untrustworthy.,untrustworthy;medium
 indicator,Text,Involute.bs5-kit,50,50,Removed from VS Marketplace: Untrustworthy.,untrustworthy;medium
 indicator,Text,IONDev.iondev,50,50,Removed from VS Marketplace: Untrustworthy.,untrustworthy;medium
@@ -2606,6 +2625,7 @@ indicator,Text,Lars-Ve.cses-tracker,50,50,Removed from VS Marketplace: Untrustwo
 indicator,Text,laurence06363.laurence-hello-world-5,50,50,Removed from VS Marketplace: Untrustworthy.,untrustworthy;medium
 indicator,Text,LazowskiAnton.CsvSmith,50,50,Removed from VS Marketplace: Untrustworthy.,untrustworthy;medium
 indicator,Text,LazowskiAnton.ImageSmith,50,50,Removed from VS Marketplace: Untrustworthy.,untrustworthy;medium
+indicator,Text,LeArtiste.focus-sounds-adhd,50,50,Removed from VS Marketplace: Untrustworthy.,untrustworthy;medium
 indicator,Text,LeiaBalan.LeiaBalan,50,50,Removed from VS Marketplace: Untrustworthy.,untrustworthy;medium
 indicator,Text,LeiaBalan.luaulink,50,50,Removed from VS Marketplace: Untrustworthy.,untrustworthy;medium
 indicator,Text,LeiaBalan.roblox-sync,50,50,Removed from VS Marketplace: Untrustworthy.,untrustworthy;medium

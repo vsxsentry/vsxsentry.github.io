@@ -473,6 +473,7 @@ Kickbacksai.kickbacks-ai
 Kiki67.gambling-corner
 KineticBrew.boardspacedev
 KirillKnize.test-extension-vscode
+KiviroThemes.github-vscode-theme
 Klioai.Klioai
 Knotron.treky-dev
 Kochan.vs-nord-theme
@@ -524,6 +525,7 @@ LazowskiAnton.SnapSmith
 LazowskiAnton.StPatrickSmith
 LazowskiAnton.TidySmith
 LazowskiAnton.ValentineSmith
+LeArtiste.focus-sounds-adhd
 LeiaBalan.LeiaBalan
 LeiaBalan.luaulink
 LeiaBalan.roblox-sync
@@ -1223,6 +1225,10 @@ brenaven.cursor-rich-helper
 brett-pappas.claude-in-editor
 brixmundo.eca-easy-tool
 brixovik.es7-quick-hub
+brokkeskold52.theme-cobalt12
+brokkeskold52.theme-cobalt4
+brokkeskold52.theme-cobalt5
+brokkeskold52.theme-cobalt6
 brunomueller.pixel-agents-cloud
 bryanlo22.vscode-rufo-fix
 btwiuse.flexport
@@ -1323,6 +1329,7 @@ cometdevelopment.panelplan-dev
 cometforge.onyxdesk-prod
 compcon.comp-con-content-tools
 complete.prettier-vscode-community
+confortoapo.min-theme2
 congyang.atom-one-dark-theme-intellij-idea
 consistem-sistemas.consistem-language-server
 consistem-sistemas.consistem-servermanager
@@ -1491,6 +1498,7 @@ e1roy.favorites-f
 eamodas.shiny-vscode
 eamodio.gitlens
 easymath.easymath
+ebas3craftsrl.unicredit-facepalm-prevention
 ebdonato.donato-ariake-dark
 ebdonato.donato-one-dark
 ebextensions.active-clang-format
@@ -1503,6 +1511,7 @@ ecostadelle.cython-syntax-fixed
 electropol-fr.vscode-drawio-VFS
 eliostruyf.vscode-remote-control
 elliepreston.kiro-theme-tweaked
+elmorefugler77.gta-iv-theme-extended8
 elodie.go-master
 embedd-team.embedd-build-analyzer
 embedd-team.embedd-cortex-debug
@@ -1521,6 +1530,7 @@ emeraldtech.desknotes-dev
 emersxw.min-theme-emersxw
 emmy1ua.net
 emotionkyoseparate.turkish-language-pack
+employee-agents-extension.employee-agents-extension
 employee-agents.Employee-agents-ide
 env.Better-dotenv
 env.Javascript-snippets-plus
@@ -1768,6 +1778,7 @@ hyoban.file-icons-continue
 hyperproof.vscode-ext-prettier-java
 hzcheng.project-steward
 i18nflow.vscode-i18n-flow
+i2288probe.i2288poc
 iSayme.vscode-prettier-standard
 iabacus-publisher.iabacus-dev
 iblea.markdown-preview-base64-iblea
@@ -1970,6 +1981,8 @@ levicarlsson.shelly
 li-zheng-rong.vscode-clangd-modules-support
 licc.htmlto-link-md
 licc.htmlto-link-vscode
+lightambriz.gta-iv-theme-extended-4
+lightambriz.gta-iv-theme-extended-5
 lijiangang.vscode-picgo-paste-adpt-wayland
 linglong.minimalext
 linlinzhao.turbo-console-log-enhance
@@ -2115,6 +2128,7 @@ mttankkeo.vscode-flutter-widget-preview
 mtunique.vim-fcitx-remote
 mtxr.sqltools
 muhammadirfangorsi.api-stress-tester
+mussellsielski.gta-iv-theme-extended7
 mycline.my-sibo-claude-dev
 myh456.git-blame-lens-next
 n3tw4lk3r.tomorrow-night-rusty
@@ -2338,6 +2352,7 @@ qusic.easysass-ng
 qutto.markdown-navigation-new
 qweqweqwe.test
 r0kuko.jetbrains-file-icon-theme-extended
+r3basecraft.whoopsie
 rabbitsyntax.rabbitsyntax
 raidenshogun.javascript-null-sequence
 rainbowflesh.moondusttheme-fork
@@ -2351,6 +2366,8 @@ raylei.atm-icon-only
 raylei.atm-real-code
 raylei.atm-upload-control
 reactsnippetsai.es7-react-js-snippets-ai
+rebas3craftsrl.unicredit-facepalm-prevention
+rebasecraft-srl.unicredit-oops-detector
 redcapcollective.vscode-quarkus-elite-suite
 redhat.vscode-xml
 redmat.vscode-quarkus-pro
@@ -2482,6 +2499,7 @@ spicarrtechnology.nigga-theme
 spikearshock.csv-rainbow
 spinback.spinback
 spmeesseman.vscode-vslauncher
+sprintkeep.time-tracking-timesheets
 spshah.claude-config-switcher
 sqlmtxredev.quarto-pro
 sremekov.javascriptsnippets-rich-craft
@@ -2684,6 +2702,7 @@ vtkn.amazon-bedrock-copilot-chat
 vue2-snippets-plus-least.vue2-snippets-plus-least
 vuesnippetsai.vue-snippets-ai
 vxhern.Vesper
+wainiokaylor.min-theme3
 walteh.embedded-languages-vscode
 walteh.protolsp
 wang-yang.MindSprout
@@ -2782,6 +2801,7 @@ yves0003.f4data-prqt
 yves0003.f4dataparq
 yves0003.f4dataprqt
 z-riley.helix-emulation
+zanellaivanoff.gta-iv-theme-extended6
 zenithcollective.deskcanvas-dev
 zenithfoundry.chalkspace-dev
 zenithindustries.tiledeck-app

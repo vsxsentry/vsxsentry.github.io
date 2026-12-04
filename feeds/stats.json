@@ -1,21 +1,21 @@
 {
-  "generated_utc": "2026-12-03T14:45:31+00:00",
-  "total_records": 2815,
-  "total_malicious": 2743,
+  "generated_utc": "2026-12-04T08:53:49+00:00",
+  "total_records": 2835,
+  "total_malicious": 2763,
   "total_risky": 72,
   "severity_counts": {
-    "critical": 966,
-    "high": 1251,
+    "critical": 983,
+    "high": 1252,
     "low": 22,
-    "medium": 576
+    "medium": 578
   },
   "category_counts": {
     "copyright-violation": 15,
     "deprecated": 2,
     "expired-domain": 1,
-    "impersonation": 1232,
+    "impersonation": 1233,
     "impersonation-malware": 5,
-    "malware": 966,
+    "malware": 983,
     "owner-request": 8,
     "potentially-malicious": 4,
     "publisher-requested": 3,
@@ -34,9 +34,9 @@
     "spam": 157,
     "spam-malware": 5,
     "typo-squatting": 1,
-    "untrustworthy": 344
+    "untrustworthy": 346
   },
-  "total_publishers": 2179,
+  "total_publishers": 2195,
   "top_publishers": [
     [
       "pit00",
