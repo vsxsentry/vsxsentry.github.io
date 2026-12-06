@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
-<ioc xmlns="http://schemas.mandiant.com/2010/ioc" id="vsxsentry-6a225967-c883-4581-bae7-21c9fedd1183">
+<ioc xmlns="http://schemas.mandiant.com/2010/ioc" id="vsxsentry-37b06600-4201-4e80-92ea-d7de19bec7ba">
 <short_description>VSXSentry VS Code Extension Threat Feed</short_description>
-<description>Generated: 2026-12-05T21:47:33+00:00</description>
+<description>Generated: 2026-12-06T03:03:30+00:00</description>
 <definition>
 <Indicator operator="OR">
   <IndicatorItem condition="contains">
@@ -1079,6 +1079,10 @@
   <IndicatorItem condition="contains">
     <Context document="processItem" search="processItem/arguments" type="mir"/>
     <Content type="string">ebas3craftsrl.unicredit-facepalm-prevention</Content>
+  </IndicatorItem>
+  <IndicatorItem condition="contains">
+    <Context document="processItem" search="processItem/arguments" type="mir"/>
+    <Content type="string">Ebola-Chan-bot.RemoteSSH-server-installer</Content>
   </IndicatorItem>
   <IndicatorItem condition="contains">
     <Context document="processItem" search="processItem/arguments" type="mir"/>

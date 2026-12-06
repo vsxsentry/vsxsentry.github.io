@@ -1,7 +1,7 @@
 {
   "name": "VSXSentry VS Code extension threat feed",
   "type": "string",
-  "version": "20261205",
+  "version": "20261206",
   "description": "VS Code extension IDs from the VSXSentry feed",
   "matching_attributes": [
     "text",
@@ -277,6 +277,7 @@
     "eamodas.shiny-vscode",
     "easymath.easymath",
     "ebas3craftsrl.unicredit-facepalm-prevention",
+    "Ebola-Chan-bot.RemoteSSH-server-installer",
     "EchelonStudios.blockchain-language-support",
     "echogroup.inkpad-dev",
     "echovision.quartzhub-dev",

@@ -1,10 +1,10 @@
 {
-  "generated_utc": "2026-12-05T21:47:33+00:00",
-  "total_records": 2835,
-  "total_malicious": 2763,
+  "generated_utc": "2026-12-06T03:03:30+00:00",
+  "total_records": 2836,
+  "total_malicious": 2764,
   "total_risky": 72,
   "severity_counts": {
-    "critical": 983,
+    "critical": 984,
     "high": 1252,
     "low": 22,
     "medium": 578
@@ -15,7 +15,7 @@
     "expired-domain": 1,
     "impersonation": 1233,
     "impersonation-malware": 5,
-    "malware": 983,
+    "malware": 984,
     "owner-request": 8,
     "potentially-malicious": 4,
     "publisher-requested": 3,
@@ -36,7 +36,7 @@
     "typo-squatting": 1,
     "untrustworthy": 346
   },
-  "total_publishers": 2195,
+  "total_publishers": 2196,
   "top_publishers": [
     [
       "pit00",
