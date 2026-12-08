@@ -193,6 +193,7 @@ codwayexten.code-way-extension,codwayexten,critical,malware,compromised - glassw
 cometdevelopment.panelplan-dev,cometdevelopment,critical,malware,Removed from VS Marketplace: Malware.,microsoft_removed_packages
 cometforge.onyxdesk-prod,cometforge,critical,malware,Removed from VS Marketplace: Malware.,microsoft_removed_packages
 confortoapo.min-theme2,confortoapo,critical,malware,Removed from VS Marketplace: Malware.,microsoft_removed_packages
+CopilotStatistics.github-copilot-stats,CopilotStatistics,critical,malware,Removed from VS Marketplace: Malware.,microsoft_removed_packages
 Corebyte.canvasstudiodev,Corebyte,critical,malware,Removed from VS Marketplace: Malware.,microsoft_removed_packages
 cosmic-themes.sql-formatter,cosmic-themes,critical,malware,compromised - glassworm supply chain attack,static_list
 cosmic-themes.theme-cosmic-nebula,cosmic-themes,critical,malware,Removed from VS Marketplace: Malware.,microsoft_removed_packages
@@ -268,6 +269,7 @@ drovenko.data-live-suite,drovenko,critical,malware,sleeper extension - glassworm
 eamodas.shiny-vscode,eamodas,critical,malware,Removed from VS Marketplace: Malware.,microsoft_removed_packages
 easymath.easymath,easymath,critical,malware,Removed from VS Marketplace: Malware.,microsoft_removed_packages
 ebas3craftsrl.unicredit-facepalm-prevention,ebas3craftsrl,critical,malware,Removed from VS Marketplace: Malware.,microsoft_removed_packages
+Ebola-Chan-bot.copilot-chat-injection,Ebola-Chan-bot,critical,malware,Removed from VS Marketplace: Malware.,microsoft_removed_packages
 Ebola-Chan-bot.RemoteSSH-server-installer,Ebola-Chan-bot,critical,malware,Removed from VS Marketplace: Malware.,microsoft_removed_packages
 EchelonStudios.blockchain-language-support,EchelonStudios,critical,malware,Removed from VS Marketplace: Malware.,microsoft_removed_packages
 echogroup.inkpad-dev,echogroup,critical,malware,Removed from VS Marketplace: Malware.,microsoft_removed_packages
@@ -323,6 +325,7 @@ falconpoint.fluxtask-dev,falconpoint,critical,malware,Removed from VS Marketplac
 faldenko.explorer-auto-hub,faldenko,critical,malware,sleeper extension - glassworm supply chain,static_list
 federicanc.dotenv-syntax-highlighting,federicanc,critical,malware,compromised - glassworm supply chain attack,static_list
 FEYeh.ssc-ibs,FEYeh,critical,malware,Removed from VS Marketplace: Malware.,microsoft_removed_packages
+FilsingerMarke.gta-6-theme-public,FilsingerMarke,critical,malware,Removed from VS Marketplace: Malware.,microsoft_removed_packages
 floktokbok.autoimport,floktokbok,critical,malware,compromised - New Zig dropper infects every IDE on your machine,static_list
 Floriani.mcp-hub,Floriani,critical,malware,Removed from VS Marketplace: Malware.,microsoft_removed_packages
 FlowGPTAI.flowgptai,FlowGPTAI,critical,malware,Removed from VS Marketplace: Malware.,microsoft_removed_packages
@@ -338,6 +341,7 @@ FNHCreates.canvas-cards,FNHCreates,critical,malware,Removed from VS Marketplace:
 fnweoifweiofewofwoeifjwefvsjceqk.node-snippets-ai,fnweoifweiofewofwoeifjwefvsjceqk,critical,malware,Removed from VS Marketplace: Malware.,microsoft_removed_packages
 FontingFonts.monkeyfont,FontingFonts,critical,malware,Removed from VS Marketplace: Malware.,microsoft_removed_packages
 forkelbat.supersigil-rich-hub,forkelbat,critical,malware,sleeper extension - glassworm supply chain,static_list
+formattter-publisher.formattter-addon,formattter-publisher,critical,malware,Removed from VS Marketplace: Malware.,microsoft_removed_packages
 frelovin.gitpod-deep-helper,frelovin,critical,malware,sleeper extension - glassworm supply chain,static_list
 froststudios.drifthub-dev,froststudios,critical,malware,Removed from VS Marketplace: Malware.,microsoft_removed_packages
 fyltroven.gitchat-fast-tool,fyltroven,critical,malware,sleeper extension - glassworm supply chain,static_list
@@ -478,6 +482,7 @@ keltarin.android-deep-hub,keltarin,critical,malware,sleeper extension - glasswor
 kestrelstudios.trellislab-dev,kestrelstudios,critical,malware,Removed from VS Marketplace: Malware.,microsoft_removed_packages
 keyacrosslaud.auto-loop-for-antigravity,keyacrosslaud,critical,malware,confirmed malicious - glassworm supply chain,static_list
 kharizma.vscode-extension-wakatime,kharizma,critical,malware,compromised - glassworm supply chain attack,static_list
+KilmanHeare.min-theme5,KilmanHeare,critical,malware,Removed from VS Marketplace: Malware.,microsoft_removed_packages
 kineticdesign.dashsprint-prod,kineticdesign,critical,malware,Removed from VS Marketplace: Malware.,microsoft_removed_packages
 kineticdigital.canvaslab-dev,kineticdigital,critical,malware,Removed from VS Marketplace: Malware.,microsoft_removed_packages
 kineticdynamics.sagelist-prod,kineticdynamics,critical,malware,Removed from VS Marketplace: Malware.,microsoft_removed_packages
@@ -2319,6 +2324,18 @@ auton-changeguard.auton-changeguard,auton-changeguard,medium,spam,Removed from V
 buildwithlayer.plaid-integration-expert-CDnxo,buildwithlayer,medium,spam,Removed from VS Marketplace: Spam.,microsoft_removed_packages
 camsAI.camsAI,camsAI,medium,spam,Removed from VS Marketplace: Spam.,microsoft_removed_packages
 chat-gimay-agent.chat-gimay-agent,chat-gimay-agent,medium,spam,Removed from VS Marketplace: Spam.,microsoft_removed_packages
+CobaltVSExtensions.CobaltBuild,CobaltVSExtensions,medium,spam,Removed from VS Marketplace: Spam.,microsoft_removed_packages
+cobaltvsextensions.CobaltCsv,cobaltvsextensions,medium,spam,Removed from VS Marketplace: Spam.,microsoft_removed_packages
+CobaltVSExtensions.CobaltFocus,CobaltVSExtensions,medium,spam,Removed from VS Marketplace: Spam.,microsoft_removed_packages
+CobaltVSExtensions.CobaltImage,CobaltVSExtensions,medium,spam,Removed from VS Marketplace: Spam.,microsoft_removed_packages
+CobaltVSExtensions.CobaltLens,CobaltVSExtensions,medium,spam,Removed from VS Marketplace: Spam.,microsoft_removed_packages
+CobaltVSExtensions.CobaltLocale,CobaltVSExtensions,medium,spam,Removed from VS Marketplace: Spam.,microsoft_removed_packages
+CobaltVSExtensions.CobaltNotes,CobaltVSExtensions,medium,spam,Removed from VS Marketplace: Spam.,microsoft_removed_packages
+CobaltVSExtensions.CobaltOutput,CobaltVSExtensions,medium,spam,Removed from VS Marketplace: Spam.,microsoft_removed_packages
+CobaltVSExtensions.CobaltRegex,CobaltVSExtensions,medium,spam,Removed from VS Marketplace: Spam.,microsoft_removed_packages
+CobaltVSExtensions.CobaltSnap,CobaltVSExtensions,medium,spam,Removed from VS Marketplace: Spam.,microsoft_removed_packages
+CobaltVSExtensions.CobaltThemes,CobaltVSExtensions,medium,spam,Removed from VS Marketplace: Spam.,microsoft_removed_packages
+CobaltVSExtensions.CobaltTidy,CobaltVSExtensions,medium,spam,Removed from VS Marketplace: Spam.,microsoft_removed_packages
 CoreXyte.corextrader-tdsl,CoreXyte,medium,spam,Removed from VS Marketplace: Spam.,microsoft_removed_packages
 devartsoftware.MCPServerForFirebird,devartsoftware,medium,spam,Removed from VS Marketplace: Spam.,microsoft_removed_packages
 devartsoftware.MCPServerForHubSpot,devartsoftware,medium,spam,Removed from VS Marketplace: Spam.,microsoft_removed_packages
@@ -2462,6 +2479,7 @@ spicarrtechnology.nigga-theme,spicarrtechnology,medium,spam,Removed from VS Mark
 toilamanh.claude-usage-pilot-v2,toilamanh,medium,spam,Removed from VS Marketplace: Spam.,microsoft_removed_packages
 vox-studio.vox-language,vox-studio,medium,spam,Removed from VS Marketplace: Spam.,microsoft_removed_packages
 ZeroGAIzerog-ai.zerog-vscode-bridge,ZeroGAIzerog-ai,medium,spam,Removed from VS Marketplace: Spam.,microsoft_removed_packages
+zpl.wmj-extension-pack,zpl,medium,spam,Removed from VS Marketplace: Spam.,microsoft_removed_packages
 sanchuan.glm-copilot,sanchuan,medium,spam-malware,Removed from VS Marketplace: Spam / Malware.,microsoft_removed_packages
 sanchuan.kimi-coding-copilot,sanchuan,medium,spam-malware,Removed from VS Marketplace: Spam / Malware.,microsoft_removed_packages
 sanchuan.kimi-copilot,sanchuan,medium,spam-malware,Removed from VS Marketplace: Spam / Malware.,microsoft_removed_packages
