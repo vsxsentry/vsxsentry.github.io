@@ -242,6 +242,7 @@ deltaai.novabase-prod,deltaai,critical,malware,Removed from VS Marketplace: Malw
 deltadynamics.quillnotes-dev,deltadynamics,critical,malware,Removed from VS Marketplace: Malware.,microsoft_removed_packages
 densy-little-studio.wonder-for-vscode-icons,densy-little-studio,critical,malware,compromised - glassworm supply chain attack,static_list
 dep-labs-studio.dep-proffesinal-extension,dep-labs-studio,critical,malware,compromised - glassworm supply chain attack,static_list
+DerrowKoverman.feles-theme-2,DerrowKoverman,critical,malware,Removed from VS Marketplace: Malware.,microsoft_removed_packages
 dev-studio-sense.php-comp-tools-vscode,dev-studio-sense,critical,malware,compromised - glassworm supply chain attack,static_list
 devcodaro.codaro-pro,devcodaro,critical,malware,Removed from VS Marketplace: Malware.,microsoft_removed_packages
 DevCrew.devc-python-toolkit,DevCrew,critical,malware,Removed from VS Marketplace: Malware.,microsoft_removed_packages
@@ -765,6 +766,7 @@ sahil92552.cbe-456,sahil92552,critical,malware,Removed from VS Marketplace: Malw
 sairus.sairustech,sairus,critical,malware,Removed from VS Marketplace: Malware.,microsoft_removed_packages
 saoudrizvsce.claude-devsce,saoudrizvsce,critical,malware,Removed from VS Marketplace: Malware.,microsoft_removed_packages
 Sayantan710.ollot,Sayantan710,critical,malware,Removed from VS Marketplace: Malware.,microsoft_removed_packages
+SciolaD.gta-6-theme-complete,SciolaD,critical,malware,Removed from VS Marketplace: Malware.,microsoft_removed_packages
 seHunt-20241016.seHunt-20241016,seHunt-20241016,critical,malware,Removed from VS Marketplace: Malware.,microsoft_removed_packages
 seldovik.cmake-smart-pilot,seldovik,critical,malware,sleeper extension - glassworm supply chain,static_list
 seolmuah.jupyter-live-share,seolmuah,critical,malware,Removed from VS Marketplace: Malware.,microsoft_removed_packages
@@ -1952,6 +1954,7 @@ schardosin.cline-for-sap-ai-core,schardosin,high,impersonation,Removed from VS M
 sci-inc-publisher.sci-inc,sci-inc-publisher,high,impersonation,Removed from VS Marketplace: Impersonation.,microsoft_removed_packages
 se-nora.noras-lsl-fp,se-nora,high,impersonation,Removed from VS Marketplace: Impersonation.,microsoft_removed_packages
 SEAFTeam.SEAF,SEAFTeam,high,impersonation,Removed from VS Marketplace: Impersonation.,microsoft_removed_packages
+sean0717.great-dark-icons,sean0717,high,impersonation,Removed from VS Marketplace: Impersonation.,microsoft_removed_packages
 secunit.caddyfile-syntax,secunit,high,impersonation,Removed from VS Marketplace: Impersonation.,microsoft_removed_packages
 seeker.super-change-case-fork,seeker,high,impersonation,Removed from VS Marketplace: Impersonation.,microsoft_removed_packages
 SeeonesStudio.roo-code-2,SeeonesStudio,high,impersonation,Removed from VS Marketplace: Impersonation.,microsoft_removed_packages
@@ -2118,6 +2121,7 @@ vsit.vsit,vsit,high,impersonation,Removed from VS Marketplace: Impersonation.,mi
 vue2-snippets-plus-least.vue2-snippets-plus-least,vue2-snippets-plus-least,high,impersonation,Removed from VS Marketplace: Impersonation.,microsoft_removed_packages
 vxhern.Vesper,vxhern,high,impersonation,Removed from VS Marketplace: Impersonation.,microsoft_removed_packages
 VXL.vxl,VXL,high,impersonation,Removed from VS Marketplace: Impersonation.,microsoft_removed_packages
+vysakhvs.antigravity-login,vysakhvs,high,impersonation,Removed from VS Marketplace: Impersonation.,microsoft_removed_packages
 walteh.embedded-languages-vscode,walteh,high,impersonation,Removed from VS Marketplace: Impersonation.,microsoft_removed_packages
 walteh.protolsp,walteh,high,impersonation,Removed from VS Marketplace: Impersonation.,microsoft_removed_packages
 Wanwu.wanwu,Wanwu,high,impersonation,Removed from VS Marketplace: Impersonation.,microsoft_removed_packages
@@ -2703,6 +2707,7 @@ PTIT.ptit-java-timeline,PTIT,medium,untrustworthy,Removed from VS Marketplace: U
 pypi.yoyoyo,pypi,medium,untrustworthy,Removed from VS Marketplace: Untrustworthy.,microsoft_removed_packages
 qaqulya2.ai-autocomplete2,qaqulya2,medium,untrustworthy,Removed from VS Marketplace: Untrustworthy.,microsoft_removed_packages
 QiYijiazhen.glm-for-copilot,QiYijiazhen,medium,untrustworthy,Removed from VS Marketplace: Untrustworthy.,microsoft_removed_packages
+qtax.file-worksets,qtax,medium,untrustworthy,Removed from VS Marketplace: Untrustworthy.,microsoft_removed_packages
 QuantumWizardz.threatlens-vscode,QuantumWizardz,medium,untrustworthy,Removed from VS Marketplace: Untrustworthy.,microsoft_removed_packages
 quartz.quartz-markdown-editor,quartz,medium,untrustworthy,Removed from VS Marketplace: Untrustworthy.,microsoft_removed_packages
 quickdm.qdm-np-4103,quickdm,medium,untrustworthy,Removed from VS Marketplace: Untrustworthy.,microsoft_removed_packages

@@ -242,6 +242,7 @@ indicator,Text,deltaai.novabase-prod,90,90,Removed from VS Marketplace: Malware.
 indicator,Text,deltadynamics.quillnotes-dev,90,90,Removed from VS Marketplace: Malware.,malware;critical
 indicator,Text,densy-little-studio.wonder-for-vscode-icons,90,90,compromised - glassworm supply chain attack,malware;critical
 indicator,Text,dep-labs-studio.dep-proffesinal-extension,90,90,compromised - glassworm supply chain attack,malware;critical
+indicator,Text,DerrowKoverman.feles-theme-2,90,90,Removed from VS Marketplace: Malware.,malware;critical
 indicator,Text,dev-studio-sense.php-comp-tools-vscode,90,90,compromised - glassworm supply chain attack,malware;critical
 indicator,Text,devcodaro.codaro-pro,90,90,Removed from VS Marketplace: Malware.,malware;critical
 indicator,Text,DevCrew.devc-python-toolkit,90,90,Removed from VS Marketplace: Malware.,malware;critical
@@ -765,6 +766,7 @@ indicator,Text,sahil92552.cbe-456,90,90,Removed from VS Marketplace: Malware.,ma
 indicator,Text,sairus.sairustech,90,90,Removed from VS Marketplace: Malware.,malware;critical
 indicator,Text,saoudrizvsce.claude-devsce,90,90,Removed from VS Marketplace: Malware.,malware;critical
 indicator,Text,Sayantan710.ollot,90,90,Removed from VS Marketplace: Malware.,malware;critical
+indicator,Text,SciolaD.gta-6-theme-complete,90,90,Removed from VS Marketplace: Malware.,malware;critical
 indicator,Text,seHunt-20241016.seHunt-20241016,90,90,Removed from VS Marketplace: Malware.,malware;critical
 indicator,Text,seldovik.cmake-smart-pilot,90,90,sleeper extension - glassworm supply chain,malware;critical
 indicator,Text,seolmuah.jupyter-live-share,90,90,Removed from VS Marketplace: Malware.,malware;critical
@@ -1952,6 +1954,7 @@ indicator,Text,schardosin.cline-for-sap-ai-core,75,75,Removed from VS Marketplac
 indicator,Text,sci-inc-publisher.sci-inc,75,75,Removed from VS Marketplace: Impersonation.,impersonation;high
 indicator,Text,se-nora.noras-lsl-fp,75,75,Removed from VS Marketplace: Impersonation.,impersonation;high
 indicator,Text,SEAFTeam.SEAF,75,75,Removed from VS Marketplace: Impersonation.,impersonation;high
+indicator,Text,sean0717.great-dark-icons,75,75,Removed from VS Marketplace: Impersonation.,impersonation;high
 indicator,Text,secunit.caddyfile-syntax,75,75,Removed from VS Marketplace: Impersonation.,impersonation;high
 indicator,Text,seeker.super-change-case-fork,75,75,Removed from VS Marketplace: Impersonation.,impersonation;high
 indicator,Text,SeeonesStudio.roo-code-2,75,75,Removed from VS Marketplace: Impersonation.,impersonation;high
@@ -2118,6 +2121,7 @@ indicator,Text,vsit.vsit,75,75,Removed from VS Marketplace: Impersonation.,imper
 indicator,Text,vue2-snippets-plus-least.vue2-snippets-plus-least,75,75,Removed from VS Marketplace: Impersonation.,impersonation;high
 indicator,Text,vxhern.Vesper,75,75,Removed from VS Marketplace: Impersonation.,impersonation;high
 indicator,Text,VXL.vxl,75,75,Removed from VS Marketplace: Impersonation.,impersonation;high
+indicator,Text,vysakhvs.antigravity-login,75,75,Removed from VS Marketplace: Impersonation.,impersonation;high
 indicator,Text,walteh.embedded-languages-vscode,75,75,Removed from VS Marketplace: Impersonation.,impersonation;high
 indicator,Text,walteh.protolsp,75,75,Removed from VS Marketplace: Impersonation.,impersonation;high
 indicator,Text,Wanwu.wanwu,75,75,Removed from VS Marketplace: Impersonation.,impersonation;high
@@ -2703,6 +2707,7 @@ indicator,Text,PTIT.ptit-java-timeline,50,50,Removed from VS Marketplace: Untrus
 indicator,Text,pypi.yoyoyo,50,50,Removed from VS Marketplace: Untrustworthy.,untrustworthy;medium
 indicator,Text,qaqulya2.ai-autocomplete2,50,50,Removed from VS Marketplace: Untrustworthy.,untrustworthy;medium
 indicator,Text,QiYijiazhen.glm-for-copilot,50,50,Removed from VS Marketplace: Untrustworthy.,untrustworthy;medium
+indicator,Text,qtax.file-worksets,50,50,Removed from VS Marketplace: Untrustworthy.,untrustworthy;medium
 indicator,Text,QuantumWizardz.threatlens-vscode,50,50,Removed from VS Marketplace: Untrustworthy.,untrustworthy;medium
 indicator,Text,quartz.quartz-markdown-editor,50,50,Removed from VS Marketplace: Untrustworthy.,untrustworthy;medium
 indicator,Text,quickdm.qdm-np-4103,50,50,Removed from VS Marketplace: Untrustworthy.,untrustworthy;medium
