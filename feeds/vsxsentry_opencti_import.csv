@@ -862,6 +862,26 @@ indicator,Text,TooneyLoner.TooneyLoner,90,90,Removed from VS Marketplace: Malwar
 indicator,Text,toowespace.worksets-extension,90,90,compromised - glassworm supply chain attack,malware;critical
 indicator,Text,tormekov.htmlmustache-fast-craft,90,90,sleeper extension - glassworm supply chain,malware;critical
 indicator,Text,tossbers.browser-open-tool,90,90,sleeper extension - glassworm supply chain,malware;critical
+indicator,Text,TracySoftware.Acrylic33,90,90,Removed from VS Marketplace: Malware.,malware;critical
+indicator,Text,TracySoftware.Birds365,90,90,Removed from VS Marketplace: Malware.,malware;critical
+indicator,Text,TracySoftware.BitcoinToolbar,90,90,Removed from VS Marketplace: Malware.,malware;critical
+indicator,Text,TracySoftware.BlockPedia,90,90,Removed from VS Marketplace: Malware.,malware;critical
+indicator,Text,TracySoftware.ChristianHolidays,90,90,Removed from VS Marketplace: Malware.,malware;critical
+indicator,Text,TracySoftware.Clickertool,90,90,Removed from VS Marketplace: Malware.,malware;critical
+indicator,Text,TracySoftware.CryptoConverter,90,90,Removed from VS Marketplace: Malware.,malware;critical
+indicator,Text,TracySoftware.Emojiglot,90,90,Removed from VS Marketplace: Malware.,malware;critical
+indicator,Text,TracySoftware.EtherWidget,90,90,Removed from VS Marketplace: Malware.,malware;critical
+indicator,Text,TracySoftware.InuiPad,90,90,Removed from VS Marketplace: Malware.,malware;critical
+indicator,Text,TracySoftware.PaletteKit,90,90,Removed from VS Marketplace: Malware.,malware;critical
+indicator,Text,TracySoftware.PrintSizeConverter,90,90,Removed from VS Marketplace: Malware.,malware;critical
+indicator,Text,TracySoftware.Puzzle15,90,90,Removed from VS Marketplace: Malware.,malware;critical
+indicator,Text,TracySoftware.SplashOLE,90,90,Removed from VS Marketplace: Malware.,malware;critical
+indicator,Text,TracySoftware.TarotTool,90,90,Removed from VS Marketplace: Malware.,malware;critical
+indicator,Text,TracySoftware.Tracy123,90,90,Removed from VS Marketplace: Malware.,malware;critical
+indicator,Text,TracySoftware.TracyBox,90,90,Removed from VS Marketplace: Malware.,malware;critical
+indicator,Text,TracySoftware.TracyToolbar142,90,90,Removed from VS Marketplace: Malware.,malware;critical
+indicator,Text,TracySoftware.VisualSplash,90,90,Removed from VS Marketplace: Malware.,malware;critical
+indicator,Text,TracySoftware.WinClicker,90,90,Removed from VS Marketplace: Malware.,malware;critical
 indicator,Text,tralarin.firefox-rich-lens,90,90,sleeper extension - glassworm supply chain,malware;critical
 indicator,Text,tralaven.c-easy-tool,90,90,sleeper extension - glassworm supply chain,malware;critical
 indicator,Text,transitrix.transitrix-studio,90,90,Removed from VS Marketplace: Malware.,malware;critical
