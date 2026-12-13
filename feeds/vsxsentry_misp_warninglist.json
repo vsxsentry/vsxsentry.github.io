@@ -1,7 +1,7 @@
 {
   "name": "VSXSentry VS Code extension threat feed",
   "type": "string",
-  "version": "20261212",
+  "version": "20261213",
   "description": "VS Code extension IDs from the VSXSentry feed",
   "matching_attributes": [
     "text",
@@ -1034,6 +1034,7 @@
     "360-Geelib-Copilot-Code.geelibcopilotcode",
     "617694668.cline-cn",
     "64kramsystem.vscode-open-in-github-wiki-fixed",
+    "6o8.explorer-sidekick",
     "723Studio.fta-ruleset-tools",
     "77qingliu.sas-syntax",
     "8bitZeta.Nand2Tetris-8bit",
@@ -2463,6 +2464,8 @@
     "LazowskiAnton.TidySmith",
     "LazowskiAnton.ValentineSmith",
     "lukasfull.protheus-app-generator",
+    "mohemedkhedr.cv-3d",
+    "mohemedkhedr.mo",
     "NormB.kamailio-lsp",
     "NormB.opensips-lsp",
     "okok909090.academic-paper-preview",

@@ -22,6 +22,7 @@
 4t-ia.4t-ia
 617694668.cline-cn
 64kramsystem.vscode-open-in-github-wiki-fixed
+6o8.explorer-sidekick
 71eb6d78-f65c-69f8-a0fd-58407e50bfc6.market
 71eb6d78-f65c-69f8-a0fd-58407e50bfc6.twilightofthewarriorswalledin
 71eb6d78-f65c-69f8-a0fd-58407e50bfc6.twilightofthewarriorswalledinhdtw
@@ -2128,6 +2129,8 @@ mnjit.mnjit-vscode
 mo-masoud.claude-code-rtl-arabic
 mo7ammedd.vscode-blur
 model-selection.TerminalRun
+mohemedkhedr.cv-3d
+mohemedkhedr.mo
 momomomowei.element-plus-mo
 mongodb.mongodb-vscode
 mparramon.vscode-language-pack-catala
