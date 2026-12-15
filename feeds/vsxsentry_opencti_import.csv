@@ -324,6 +324,7 @@ indicator,Text,FaceCrypto.chocolatesnack,90,90,Removed from VS Marketplace: Malw
 indicator,Text,falconcyber.atlaslab-dev,90,90,Removed from VS Marketplace: Malware.,malware;critical
 indicator,Text,falconpoint.fluxtask-dev,90,90,Removed from VS Marketplace: Malware.,malware;critical
 indicator,Text,faldenko.explorer-auto-hub,90,90,sleeper extension - glassworm supply chain,malware;critical
+indicator,Text,farinamfoghi.data-science-notebook-assist,90,90,Removed from VS Marketplace: Malware.,malware;critical
 indicator,Text,federicanc.dotenv-syntax-highlighting,90,90,compromised - glassworm supply chain attack,malware;critical
 indicator,Text,FEYeh.ssc-ibs,90,90,Removed from VS Marketplace: Malware.,malware;critical
 indicator,Text,FilsingerMarke.gta-6-theme-public,90,90,Removed from VS Marketplace: Malware.,malware;critical
@@ -639,6 +640,7 @@ indicator,Text,orbitservices.studiowork-app,90,90,Removed from VS Marketplace: M
 indicator,Text,orbitstack.nodeworks-dev,90,90,Removed from VS Marketplace: Malware.,malware;critical
 indicator,Text,orbitstudios.emberdeck-prod,90,90,Removed from VS Marketplace: Malware.,malware;critical
 indicator,Text,orbittech.weavelab-prod,90,90,Removed from VS Marketplace: Malware.,malware;critical
+indicator,Text,orgitpo.orange-gitpod-theme,90,90,Removed from VS Marketplace: Malware.,malware;critical
 indicator,Text,OryonTechnology.oryon,90,90,Removed from VS Marketplace: Malware.,malware;critical
 indicator,Text,ost-fh.micropython-for-arduino,90,90,Removed from VS Marketplace: Malware.,malware;critical
 indicator,Text,otimiza.local-agent-screen-viewer,90,90,Removed from VS Marketplace: Malware.,malware;critical
@@ -1849,6 +1851,7 @@ indicator,Text,phantomgz.vscode-theme-onedark-c,75,75,Removed from VS Marketplac
 indicator,Text,phillip-merritt.vscode-beads-rust,75,75,Removed from VS Marketplace: Impersonation.,impersonation;high
 indicator,Text,PhungXuanAnh.auto-run-command-with-condition,75,75,Removed from VS Marketplace: Impersonation.,impersonation;high
 indicator,Text,phyrasaur.vscodian,75,75,Removed from VS Marketplace: Impersonation.,impersonation;high
+indicator,Text,pink-slime.pink-slime,75,75,Removed from VS Marketplace: Impersonation.,impersonation;high
 indicator,Text,pit00.brackets-scopes,75,75,Removed from VS Marketplace: Impersonation.,impersonation;high
 indicator,Text,pit00.brackets-selection-plus,75,75,Removed from VS Marketplace: Impersonation.,impersonation;high
 indicator,Text,pit00.cursor-view-focus,75,75,Removed from VS Marketplace: Impersonation.,impersonation;high
@@ -2087,6 +2090,7 @@ indicator,Text,TobiasHochguertel.catalog-lens,75,75,Removed from VS Marketplace:
 indicator,Text,TobiasHochguertel.image-viewer-fork,75,75,Removed from VS Marketplace: Impersonation.,impersonation;high
 indicator,Text,TobiasHochguertel.pattern-links-fork,75,75,Removed from VS Marketplace: Impersonation.,impersonation;high
 indicator,Text,tohuw.focus-lines,75,75,Removed from VS Marketplace: Impersonation.,impersonation;high
+indicator,Text,tokyo-night.nvtokyo,75,75,Removed from VS Marketplace: Impersonation.,impersonation;high
 indicator,Text,Tone.prettier-vscode-wolfram,75,75,Removed from VS Marketplace: Impersonation.,impersonation;high
 indicator,Text,Tone.wolfram-prettier-vscode,75,75,Removed from VS Marketplace: Impersonation.,impersonation;high
 indicator,Text,TONFoundation.func-language,75,75,Removed from VS Marketplace: Impersonation.,impersonation;high

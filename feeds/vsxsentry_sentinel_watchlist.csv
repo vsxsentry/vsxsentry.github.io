@@ -324,6 +324,7 @@ FaceCrypto.chocolatesnack,FaceCrypto,critical,malware,Removed from VS Marketplac
 falconcyber.atlaslab-dev,falconcyber,critical,malware,Removed from VS Marketplace: Malware.,microsoft_removed_packages
 falconpoint.fluxtask-dev,falconpoint,critical,malware,Removed from VS Marketplace: Malware.,microsoft_removed_packages
 faldenko.explorer-auto-hub,faldenko,critical,malware,sleeper extension - glassworm supply chain,static_list
+farinamfoghi.data-science-notebook-assist,farinamfoghi,critical,malware,Removed from VS Marketplace: Malware.,microsoft_removed_packages
 federicanc.dotenv-syntax-highlighting,federicanc,critical,malware,compromised - glassworm supply chain attack,static_list
 FEYeh.ssc-ibs,FEYeh,critical,malware,Removed from VS Marketplace: Malware.,microsoft_removed_packages
 FilsingerMarke.gta-6-theme-public,FilsingerMarke,critical,malware,Removed from VS Marketplace: Malware.,microsoft_removed_packages
@@ -639,6 +640,7 @@ orbitservices.studiowork-app,orbitservices,critical,malware,Removed from VS Mark
 orbitstack.nodeworks-dev,orbitstack,critical,malware,Removed from VS Marketplace: Malware.,microsoft_removed_packages
 orbitstudios.emberdeck-prod,orbitstudios,critical,malware,Removed from VS Marketplace: Malware.,microsoft_removed_packages
 orbittech.weavelab-prod,orbittech,critical,malware,Removed from VS Marketplace: Malware.,microsoft_removed_packages
+orgitpo.orange-gitpod-theme,orgitpo,critical,malware,Removed from VS Marketplace: Malware.,microsoft_removed_packages
 OryonTechnology.oryon,OryonTechnology,critical,malware,Removed from VS Marketplace: Malware.,microsoft_removed_packages
 ost-fh.micropython-for-arduino,ost-fh,critical,malware,Removed from VS Marketplace: Malware.,microsoft_removed_packages
 otimiza.local-agent-screen-viewer,otimiza,critical,malware,Removed from VS Marketplace: Malware.,microsoft_removed_packages
@@ -1849,6 +1851,7 @@ phantomgz.vscode-theme-onedark-c,phantomgz,high,impersonation,Removed from VS Ma
 phillip-merritt.vscode-beads-rust,phillip-merritt,high,impersonation,Removed from VS Marketplace: Impersonation.,microsoft_removed_packages
 PhungXuanAnh.auto-run-command-with-condition,PhungXuanAnh,high,impersonation,Removed from VS Marketplace: Impersonation.,microsoft_removed_packages
 phyrasaur.vscodian,phyrasaur,high,impersonation,Removed from VS Marketplace: Impersonation.,microsoft_removed_packages
+pink-slime.pink-slime,pink-slime,high,impersonation,Removed from VS Marketplace: Impersonation.,microsoft_removed_packages
 pit00.brackets-scopes,pit00,high,impersonation,Removed from VS Marketplace: Impersonation.,microsoft_removed_packages
 pit00.brackets-selection-plus,pit00,high,impersonation,Removed from VS Marketplace: Impersonation.,microsoft_removed_packages
 pit00.cursor-view-focus,pit00,high,impersonation,Removed from VS Marketplace: Impersonation.,microsoft_removed_packages
@@ -2087,6 +2090,7 @@ TobiasHochguertel.catalog-lens,TobiasHochguertel,high,impersonation,Removed from
 TobiasHochguertel.image-viewer-fork,TobiasHochguertel,high,impersonation,Removed from VS Marketplace: Impersonation.,microsoft_removed_packages
 TobiasHochguertel.pattern-links-fork,TobiasHochguertel,high,impersonation,Removed from VS Marketplace: Impersonation.,microsoft_removed_packages
 tohuw.focus-lines,tohuw,high,impersonation,Removed from VS Marketplace: Impersonation.,microsoft_removed_packages
+tokyo-night.nvtokyo,tokyo-night,high,impersonation,Removed from VS Marketplace: Impersonation.,microsoft_removed_packages
 Tone.prettier-vscode-wolfram,Tone,high,impersonation,Removed from VS Marketplace: Impersonation.,microsoft_removed_packages
 Tone.wolfram-prettier-vscode,Tone,high,impersonation,Removed from VS Marketplace: Impersonation.,microsoft_removed_packages
 TONFoundation.func-language,TONFoundation,high,impersonation,Removed from VS Marketplace: Impersonation.,microsoft_removed_packages
