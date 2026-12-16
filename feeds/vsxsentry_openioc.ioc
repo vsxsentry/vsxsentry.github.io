@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
-<ioc xmlns="http://schemas.mandiant.com/2010/ioc" id="vsxsentry-33d8d9a3-bc7f-4849-8942-7183afbd77f1">
+<ioc xmlns="http://schemas.mandiant.com/2010/ioc" id="vsxsentry-8e3d1276-98c7-48ff-b075-f0ba17491202">
 <short_description>VSXSentry VS Code Extension Threat Feed</short_description>
-<description>Generated: 2026-12-16T15:10:51+00:00</description>
+<description>Generated: 2026-12-16T22:56:52+00:00</description>
 <definition>
 <Indicator operator="OR">
   <IndicatorItem condition="contains">
@@ -2386,6 +2386,10 @@
   </IndicatorItem>
   <IndicatorItem condition="contains">
     <Context document="processItem" search="processItem/arguments" type="mir"/>
+    <Content type="string">mira-radfurt.agentic-tabs</Content>
+  </IndicatorItem>
+  <IndicatorItem condition="contains">
+    <Context document="processItem" search="processItem/arguments" type="mir"/>
     <Content type="string">MisterAAR.codex-ai-pro</Content>
   </IndicatorItem>
   <IndicatorItem condition="contains">
@@ -3247,6 +3251,10 @@
   <IndicatorItem condition="contains">
     <Context document="processItem" search="processItem/arguments" type="mir"/>
     <Content type="string">stadiumgripier.vscode-onedark-theme</Content>
+  </IndicatorItem>
+  <IndicatorItem condition="contains">
+    <Context document="processItem" search="processItem/arguments" type="mir"/>
+    <Content type="string">staffquery.staff-coding</Content>
   </IndicatorItem>
   <IndicatorItem condition="contains">
     <Context document="processItem" search="processItem/arguments" type="mir"/>

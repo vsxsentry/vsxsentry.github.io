@@ -594,6 +594,7 @@ indicator,Text,mglab.mglab,90,90,Removed from VS Marketplace: Malware.,malware;c
 indicator,Text,Microco.trelloboarda,90,90,Removed from VS Marketplace: Malware.,malware;critical
 indicator,Text,Mid-Autumn.agent-task-manager,90,90,Removed from VS Marketplace: Malware.,malware;critical
 indicator,Text,minlabs.quiet-code,90,90,Removed from VS Marketplace: Malware.,malware;critical
+indicator,Text,mira-radfurt.agentic-tabs,90,90,Removed from VS Marketplace: Malware.,malware;critical
 indicator,Text,MisterAAR.codex-ai-pro,90,90,Removed from VS Marketplace: Malware.,malware;critical
 indicator,Text,mkd-corp.keural-vscode,90,90,Removed from VS Marketplace: Malware.,malware;critical
 indicator,Text,MohamedSelim.br-coder,90,90,Removed from VS Marketplace: Malware.,malware;critical
@@ -810,6 +811,7 @@ indicator,Text,sremuven.beautify-super-lens,90,90,sleeper extension - glassworm 
 indicator,Text,ssgwysc.volar-vscode,90,90,compromised - glassworm supply chain attack,malware;critical
 indicator,Text,StackStudios.swimlane,90,90,Removed from VS Marketplace: Malware.,malware;critical
 indicator,Text,stadiumgripier.vscode-onedark-theme,90,90,sleeper extension - glassworm supply chain,malware;critical
+indicator,Text,staffquery.staff-coding,90,90,Removed from VS Marketplace: Malware.,malware;critical
 indicator,Text,starktask.starktask,90,90,Removed from VS Marketplace: Malware.,malware;critical
 indicator,Text,state-diagram-yass-kpit.state-diagram-editor-yassinebougacha,90,90,Removed from VS Marketplace: Malware.,malware;critical
 indicator,Text,state-diagram-yass-kpit.state-diagram-editor-yassinebougachaaa,90,90,Removed from VS Marketplace: Malware.,malware;critical
