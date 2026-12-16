@@ -328,6 +328,7 @@ indicator,Text,farinamfoghi.data-science-notebook-assist,90,90,Removed from VS M
 indicator,Text,federicanc.dotenv-syntax-highlighting,90,90,compromised - glassworm supply chain attack,malware;critical
 indicator,Text,FEYeh.ssc-ibs,90,90,Removed from VS Marketplace: Malware.,malware;critical
 indicator,Text,FilsingerMarke.gta-6-theme-public,90,90,Removed from VS Marketplace: Malware.,malware;critical
+indicator,Text,FlazHostCom.flazhost-xpose,90,90,Removed from VS Marketplace: Malware.,malware;critical
 indicator,Text,floktokbok.autoimport,90,90,compromised - New Zig dropper infects every IDE on your machine,malware;critical
 indicator,Text,Floriani.mcp-hub,90,90,Removed from VS Marketplace: Malware.,malware;critical
 indicator,Text,FlowGPTAI.flowgptai,90,90,Removed from VS Marketplace: Malware.,malware;critical
@@ -351,6 +352,7 @@ indicator,Text,galegroup.cedartask-prod,90,90,Removed from VS Marketplace: Malwa
 indicator,Text,galeresearch.draftpad-app,90,90,Removed from VS Marketplace: Malware.,malware;critical
 indicator,Text,galeview.novasync-prod,90,90,Removed from VS Marketplace: Malware.,malware;critical
 indicator,Text,gastholve.shell-pro-kit,90,90,sleeper extension - glassworm supply chain,malware;critical
+indicator,Text,GateTestHQ.gatetest,90,90,Removed from VS Marketplace: Malware.,malware;critical
 indicator,Text,GavinLamWood.vs-blanket,90,90,Removed from VS Marketplace: Malware.,malware;critical
 indicator,Text,GavinLWood.introai,90,90,Removed from VS Marketplace: Malware.,malware;critical
 indicator,Text,GavinWoodETH.solid-eth,90,90,Removed from VS Marketplace: Malware.,malware;critical
