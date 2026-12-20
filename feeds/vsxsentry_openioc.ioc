@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
-<ioc xmlns="http://schemas.mandiant.com/2010/ioc" id="vsxsentry-b4cd1f4f-e856-4d3b-ae47-2cf8e4f83be2">
+<ioc xmlns="http://schemas.mandiant.com/2010/ioc" id="vsxsentry-08ad1d94-48b6-4973-b5ea-bd0bf27ac4af">
 <short_description>VSXSentry VS Code Extension Threat Feed</short_description>
-<description>Generated: 2026-12-20T07:45:26+00:00</description>
+<description>Generated: 2026-12-20T14:10:09+00:00</description>
 <definition>
 <Indicator operator="OR">
   <IndicatorItem condition="contains">
