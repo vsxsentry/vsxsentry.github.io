@@ -1,7 +1,7 @@
 {
   "name": "VSXSentry VS Code extension threat feed",
   "type": "string",
-  "version": "20261224",
+  "version": "20261225",
   "description": "VS Code extension IDs from the VSXSentry feed",
   "matching_attributes": [
     "text",
@@ -96,6 +96,7 @@
     "ashutosh-sanodia.riai-marketplace-mcp",
     "ashutosh-sanodia.translator-plugin",
     "astrasystems.summitlane-app",
+    "astroskate.chemistry-decorators",
     "AtIassianlm.Trello-Boarding",
     "atIassiansum.Trello-Boards",
     "AtlassianLLC.TrelloLLC",
@@ -2856,7 +2857,6 @@
     "vpp-lang.vplusplus",
     "VSCodeIndustries.azure-devops-sync-helper-presso",
     "wang-yang.MindSprout",
-    "WaseemAbbas.10xengineer-eda",
     "wavepeak.slatecanvas-dev",
     "wenox.wenox",
     "weoptimize.wmark",

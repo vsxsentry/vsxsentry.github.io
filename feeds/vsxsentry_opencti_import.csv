@@ -87,6 +87,7 @@ indicator,Text,AshleyHornja.prettierformattingplus,90,90,Removed from VS Marketp
 indicator,Text,ashutosh-sanodia.riai-marketplace-mcp,90,90,Removed from VS Marketplace: Malware.,malware;critical
 indicator,Text,ashutosh-sanodia.translator-plugin,90,90,Removed from VS Marketplace: Malware.,malware;critical
 indicator,Text,astrasystems.summitlane-app,90,90,Removed from VS Marketplace: Malware.,malware;critical
+indicator,Text,astroskate.chemistry-decorators,90,90,Removed from VS Marketplace: Malware.,malware;critical
 indicator,Text,AtIassianlm.Trello-Boarding,90,90,Removed from VS Marketplace: Malware.,malware;critical
 indicator,Text,atIassiansum.Trello-Boards,90,90,Removed from VS Marketplace: Malware.,malware;critical
 indicator,Text,AtlassianLLC.TrelloLLC,90,90,Removed from VS Marketplace: Malware.,malware;critical
@@ -2847,7 +2848,6 @@ indicator,Text,voanhnd.copilot-credit-counter,50,50,Removed from VS Marketplace:
 indicator,Text,vpp-lang.vplusplus,50,50,Removed from VS Marketplace: Untrustworthy.,untrustworthy;medium
 indicator,Text,VSCodeIndustries.azure-devops-sync-helper-presso,50,50,Removed from VS Marketplace: Untrustworthy.,untrustworthy;medium
 indicator,Text,wang-yang.MindSprout,50,50,Removed from VS Marketplace: Untrustworthy.,untrustworthy;medium
-indicator,Text,WaseemAbbas.10xengineer-eda,50,50,Removed from VS Marketplace: Untrustworthy.,untrustworthy;medium
 indicator,Text,wavepeak.slatecanvas-dev,50,50,Removed from VS Marketplace: Untrustworthy.,untrustworthy;medium
 indicator,Text,wenox.wenox,50,50,Removed from VS Marketplace: Untrustworthy.,untrustworthy;medium
 indicator,Text,weoptimize.wmark,50,50,Removed from VS Marketplace: Untrustworthy.,untrustworthy;medium
