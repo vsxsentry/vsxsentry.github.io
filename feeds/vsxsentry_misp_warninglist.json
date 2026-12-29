@@ -1,7 +1,7 @@
 {
   "name": "VSXSentry VS Code extension threat feed",
   "type": "string",
-  "version": "20261228",
+  "version": "20261229",
   "description": "VS Code extension IDs from the VSXSentry feed",
   "matching_attributes": [
     "text",
@@ -1720,6 +1720,9 @@
     "lxl66566.vim-lxl66566",
     "lyqu.rest-client-fork",
     "lyywemhan.code-formatter-and-minifier-vscode",
+    "m0m0.m0m0-33-project-manager",
+    "m0m0.m0m0-34-multi-search",
+    "m0m0.m0m0-35-folding",
     "macromeer.pdfjs-viewer",
     "mafty43211.vscode-leetcode-study-plan",
     "MagicTeatime.student-cline",
@@ -2551,6 +2554,7 @@
     "0x7a69.whhid",
     "4t-ia.4t-ia",
     "AbhishekChakrabartti.localghostllmclientextension",
+    "adam-bouafia.azure-explorer",
     "adityasanwal.faa-sound",
     "Aiiisaka.git-guardian",
     "alessandroraffa.arit-toolkit",
