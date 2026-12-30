@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
-<ioc xmlns="http://schemas.mandiant.com/2010/ioc" id="vsxsentry-058a66e2-ee6e-4678-aabf-9d65edb3f1e1">
+<ioc xmlns="http://schemas.mandiant.com/2010/ioc" id="vsxsentry-d653c4bd-059a-4001-8e1b-efd3abcec448">
 <short_description>VSXSentry VS Code Extension Threat Feed</short_description>
-<description>Generated: 2026-12-30T05:36:26+00:00</description>
+<description>Generated: 2026-12-30T13:52:15+00:00</description>
 <definition>
 <Indicator operator="OR">
   <IndicatorItem condition="contains">
@@ -4327,6 +4327,10 @@
   <IndicatorItem condition="contains">
     <Context document="processItem" search="processItem/arguments" type="mir"/>
     <Content type="string">alex-fitzgerald.neuromancer</Content>
+  </IndicatorItem>
+  <IndicatorItem condition="contains">
+    <Context document="processItem" search="processItem/arguments" type="mir"/>
+    <Content type="string">alexandrucpetrini.opencode-terminal-sidebar</Content>
   </IndicatorItem>
   <IndicatorItem condition="contains">
     <Context document="processItem" search="processItem/arguments" type="mir"/>
@@ -9970,6 +9974,26 @@
   </IndicatorItem>
   <IndicatorItem condition="contains">
     <Context document="processItem" search="processItem/arguments" type="mir"/>
+    <Content type="string">pooolll.BEST-Free-Download-Video-Mesum-Larangan-Badung-Bergetar</Content>
+  </IndicatorItem>
+  <IndicatorItem condition="contains">
+    <Context document="processItem" search="processItem/arguments" type="mir"/>
+    <Content type="string">pooolll.GEOMETRY-DASH-NOCLIP-I-Dont-Rly-Hack-FULL</Content>
+  </IndicatorItem>
+  <IndicatorItem condition="contains">
+    <Context document="processItem" search="processItem/arguments" type="mir"/>
+    <Content type="string">pooolll.HD-Online-Player-Ramayana--The-Epic-In-Hindi-Torre-LINK</Content>
+  </IndicatorItem>
+  <IndicatorItem condition="contains">
+    <Context document="processItem" search="processItem/arguments" type="mir"/>
+    <Content type="string">pooolll.Pilgrim-Treasure-Island-Sample-Library-WAV</Content>
+  </IndicatorItem>
+  <IndicatorItem condition="contains">
+    <Context document="processItem" search="processItem/arguments" type="mir"/>
+    <Content type="string">pooolll.Starboy-Sample-Pack-And-Drum-Kit-WAV</Content>
+  </IndicatorItem>
+  <IndicatorItem condition="contains">
+    <Context document="processItem" search="processItem/arguments" type="mir"/>
     <Content type="string">qpluslang.qplusos</Content>
   </IndicatorItem>
   <IndicatorItem condition="contains">
@@ -10139,6 +10163,34 @@
   <IndicatorItem condition="contains">
     <Context document="processItem" search="processItem/arguments" type="mir"/>
     <Content type="string">vox-studio.vox-language</Content>
+  </IndicatorItem>
+  <IndicatorItem condition="contains">
+    <Context document="processItem" search="processItem/arguments" type="mir"/>
+    <Content type="string">xWowanx.A3-Times-Azlat-Download76-BEST</Content>
+  </IndicatorItem>
+  <IndicatorItem condition="contains">
+    <Context document="processItem" search="processItem/arguments" type="mir"/>
+    <Content type="string">xWowanx.BEST-1st-Studio-Siberian-Mouse-Masha-And-Veronika-Babko</Content>
+  </IndicatorItem>
+  <IndicatorItem condition="contains">
+    <Context document="processItem" search="processItem/arguments" type="mir"/>
+    <Content type="string">xWowanx.Dolcemodz-Sophie-Sets-1-38-kafchah</Content>
+  </IndicatorItem>
+  <IndicatorItem condition="contains">
+    <Context document="processItem" search="processItem/arguments" type="mir"/>
+    <Content type="string">xWowanx.Image-Line-Newtone-Vst-Rar-HOT</Content>
+  </IndicatorItem>
+  <IndicatorItem condition="contains">
+    <Context document="processItem" search="processItem/arguments" type="mir"/>
+    <Content type="string">xWowanx.Solucionario-De-Ingenieria-Economica-De-Degarmo-12-Edl-annmad</Content>
+  </IndicatorItem>
+  <IndicatorItem condition="contains">
+    <Context document="processItem" search="processItem/arguments" type="mir"/>
+    <Content type="string">xWowanx.Srirastu-Subhamastu-Kannada-Movie-UPDATED-Download</Content>
+  </IndicatorItem>
+  <IndicatorItem condition="contains">
+    <Context document="processItem" search="processItem/arguments" type="mir"/>
+    <Content type="string">xWowanx.VERIFIED-Desi-Boyz-Movie-Download-Mobile-Mp4-Hd</Content>
   </IndicatorItem>
   <IndicatorItem condition="contains">
     <Context document="processItem" search="processItem/arguments" type="mir"/>
